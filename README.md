@@ -11,6 +11,6 @@ This project explores the **CORD-19 COVID-19 research dataset** using **Pandas, 
 ##  Run Locally
 ```bash
 git clone https://github.com/Topher254/Frameworks_Assignment.git
-cd week8
+cd Frameworks_Assignment
 pip install -r requirements.txt
 streamlit run app.py
